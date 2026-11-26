@@ -3,14 +3,15 @@
   "name": "accounting-customer-portal-filament",
   "display_name": "Accounting Customer Portal Filament",
   "description": "Filament 5 customer portal surfaces.",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "category": "presentation",
   "provider": "Liberu\\Accounting\\CustomerPortalFilament\\CustomerPortalFilamentServiceProvider",
   "requires": {
     "php": "^8.5",
     "laravel": "^13.0",
     "packages": {
-      "liberusoftware/module-accounting-customer-portal": "^1.0"
+      "liberusoftware/module-accounting-customer-portal": "^1.0",
+      "liberusoftware/module-accounting-erp": "^1.0"
     }
   },
   "capabilities": [
@@ -23,6 +24,9 @@
   "presentation": {
     "filament": {
       "app": [
+        "Liberu\\Accounting\\CustomerPortalFilament\\CustomerPortalFilamentPlugin"
+      ],
+      "customer": [
         "Liberu\\Accounting\\CustomerPortalFilament\\CustomerPortalFilamentPlugin"
       ]
     }
